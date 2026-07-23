@@ -208,11 +208,7 @@ http://YOUR_IP:5000/
 
 ## Developed By
 
-**Vaishnavi Shivaji Mahadik\n**
-**Nilakshi Rameshwar Kuldhar\n**
-**Vaibhav Ashok Kalwaghe\n**
-**Kaveri Sunil Lute\n**
-**Suraj Balu Kandalkar**
+**Vaishnavi Shivaji Mahadik**
 ---
 
 ## GitHub
